@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app1-config
+data:
+  port_number: "8000"
+  env: dev
+  hostname: cm.utrains.org
+  Team: DevOps
